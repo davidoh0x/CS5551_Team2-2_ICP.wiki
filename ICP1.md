@@ -22,10 +22,17 @@ h.Node and NPM
 ![](https://raw.githubusercontent.com/davidoh0x/CS5551_Team2-2_ICP/master/ICP1/ionic%20node%20npm.png)
 
 github will be used for version control so team can collaborate
+
 zenhub will be used as project management tool
+
 creatly will be used as wire framing tool
+
 webstorm is java script heavy ide we will use
+
 android studio is another ide for android app
+
 brackets is another ide
+
 ionic is for hybrid app development
+
 node is javascript run time enviorment and npm is for node version control and package control
