@@ -12,7 +12,7 @@ d.Web storm
 ![](https://raw.githubusercontent.com/davidoh0x/CS5551_Team2-2_ICP/master/ICP1/webstorm.png)
 
 e.Android studio
-![](https://raw.githubusercontent.com/davidoh0x/CS5551_Team2-2_ICP/master/ICP1/androidb%20studio.png)
+![](https://raw.githubusercontent.com/davidoh0x/CS5551_Team2-2_ICP/master/ICP1/android%20studio.png)
 
 f.Brackets
 ![](https://raw.githubusercontent.com/davidoh0x/CS5551_Team2-2_ICP/master/ICP1/brackets.png)
